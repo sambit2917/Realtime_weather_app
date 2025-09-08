@@ -1,0 +1,22 @@
+[
+  {
+    "city": "Bhubaneswar",
+    "units": "metric"
+  },
+  {
+    "city": "London",
+    "units": "metric"
+  },
+  {
+    "city": "New York, US",
+    "units": "imperial"
+  },
+  {
+    "city": "Paris, FR",
+    "units": "metric"
+  },
+  {
+    "city": "Tokyo",
+    "units": "metric"
+  }
+]
